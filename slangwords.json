@@ -1,0 +1,8 @@
+//JSON file to store slang words that can be used as answer in Whats the Word
+{
+  "name": "slang-words",
+  "private": true,
+  "scripts": {
+    
+  }
+}

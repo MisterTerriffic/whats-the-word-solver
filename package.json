@@ -1,0 +1,9 @@
+{
+  "name": "whats-the-word-solver",
+  "private": true,
+  "scripts": {
+    "words": "node scripts/build-words.js",
+    "test": "node test/solver.test.js",
+    "start": "npx serve ."
+  }
+}
