@@ -21,15 +21,18 @@
     <section id="history" aria-label="Guesses so far"></section>
 
     <section id="entry">
-      <p class="hint">Type the word you guessed, then tap each tile to match the game: grey, blue, green.</p>
-      <input id="word" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Your guess">
+      <p class="hint">Type in the word you wish to guess, leave the letter grey if it is not in the word,
+         then tap each tile to match the game's suggestions. Tap once for blue,  tap twice for green, 
+         and tap three times to return to grey. Click Add Guess to reduce the word possibilities based on your 
+         tiles input. You have 6 guesses to find the word then click reset at the top to start the solver over.</p>
+      <input id="word" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Enter Your Guess Here">
       <div id="tiles" class="row"></div>
-      <button id="add" type="button">Add guess</button>
+      <button id="add" type="button">Add Guess</button>
       <p id="guessCount"></p>
     </section>
 
     <section id="results">
-      <h2>Possible words <span id="count"></span></h2>
+      <h2>Word Possibilities <span id="count"></span></h2>
       <p id="suggestion"></p>
       <ul id="list"></ul>
       <p id="status"></p>
